@@ -1,6 +1,46 @@
-# 拼多多面经：秋招春招实习面试真题（5 个岗位）
+# 拼多多面经：秋招春招实习社招面试真题（11 个岗位）
 
 按岗位整理的拼多多近期面经：每个岗位列出面试轮次、常考方向和两道示例题。完整题目在 [面经库 · 拼多多](https://mianjingku.com/gongsi/pinduoduo)。
+
+## 运营管培生校招面经
+
+- 收录：32 篇面经，305 道题
+- 面试轮次：一面 · 业务面 → 二面 · 业务面 → 三面 · HR 面
+- 常考方向：求职动机、实习经历、电商业务理解、场景题、工作强度、HR 面
+- 示例题：
+  - 你认为拼多多应该做闪购吗？
+  - 怎么说服当地商家入驻 Temu？
+- 完整面经：[拼多多运营管培生校招面经](https://mianjingku.com/mianjing/pinduoduo-yunying-campus)
+
+## 客户端研发校招面经
+
+- 收录：14 篇面经，178 道题
+- 面试轮次：一面 · 技术面 → 二面 · 技术面 → 三面 · 技术面 / 主管面 → HR 面
+- 常考方向：操作系统、并发与死锁、HTTPS、Java 基础、手撕算法、工作强度
+- 示例题：
+  - 两个线程以相反顺序获取两把锁，会发生什么？为什么？
+  - 一个程序是怎么从源代码变成可执行文件的？静态链接和动态链接有什么区别？
+- 完整面经：[拼多多客户端研发校招面经](https://mianjingku.com/mianjing/pinduoduo-kehuduan-campus)
+
+## 服务端研发校招面经
+
+- 收录：11 篇面经，155 道题
+- 面试轮次：一面 · 技术面 → 二面 · 技术面 → 三面 · 技术面 / 主管面 → HR 面
+- 常考方向：手撕算法、Redis 与缓存、消息队列、MySQL、计算机网络、项目深挖
+- 示例题：
+  - Redis 分布式锁提前释放了怎么办？
+  - 服务端监听了端口，但一直不 accept 新连接、也不处理请求，客户端继续发请求会发生什么？
+- 完整面经：[拼多多服务端研发校招面经](https://mianjingku.com/mianjing/pinduoduo-houduan-campus)
+
+## 服务端研发实习生实习面经
+
+- 收录：9 篇面经，129 道题
+- 面试轮次：一面 · 技术面 → 二面 · 技术面 → 三面 · 技术面 / 综合面 → HR 面
+- 常考方向：Java 并发、JVM、MySQL、Redis、手撕算法、场景题
+- 示例题：
+  - synchronized 和 ReentrantLock 有什么区别？想用公平锁怎么办？ReentrantLock 底层怎么实现？
+  - 防超卖时 Redis 超时了会怎样？怎么解决？
+- 完整面经：[拼多多服务端研发实习生实习面经](https://mianjingku.com/mianjing/pinduoduo-houduan-intern)
 
 ## 产品管培生校招面经
 
@@ -12,26 +52,6 @@
   - 平台上商品普遍便宜，用户会担心质量，有什么产品手段能打消这种顾虑？
 - 完整面经：[拼多多产品管培生校招面经](https://mianjingku.com/mianjing/pinduoduo-chanpin-jingli-campus)
 
-## 服务端研发校招面经
-
-- 收录：8 篇面经，115 道题
-- 面试轮次：一面 · 技术面 → 二面 · 技术面 → 三面 · 技术面 / 主管面 → HR 面
-- 常考方向：手撕算法、Redis 与缓存、消息队列、MySQL、计算机网络、项目深挖
-- 示例题：
-  - Redis 分布式锁提前释放了怎么办？
-  - 服务端监听了端口，但一直不 accept 新连接、也不处理请求，客户端继续发请求会发生什么？
-- 完整面经：[拼多多服务端研发校招面经](https://mianjingku.com/mianjing/pinduoduo-houduan-campus)
-
-## 服务端研发实习生实习面经
-
-- 收录：8 篇面经，115 道题
-- 面试轮次：一面 · 技术面 → 二面 · 技术面 → 三面 · 技术面 / 综合面 → HR 面
-- 常考方向：Java 并发、JVM、MySQL、Redis、手撕算法、场景题
-- 示例题：
-  - synchronized 和 ReentrantLock 有什么区别？想用公平锁怎么办？ReentrantLock 底层怎么实现？
-  - 防超卖时 Redis 超时了会怎样？怎么解决？
-- 完整面经：[拼多多服务端研发实习生实习面经](https://mianjingku.com/mianjing/pinduoduo-houduan-intern)
-
 ## 算法工程师校招面经
 
 - 收录：8 篇面经，81 道题
@@ -42,16 +62,56 @@
   - 多任务学习模型里，每个任务的正负样本是怎么设计的？会不会有偏差？
 - 完整面经：[拼多多算法工程师校招面经](https://mianjingku.com/mianjing/pinduoduo-suanfa-campus)
 
-## 运营管培生校招面经
+## 前端开发校招面经
 
-- 收录：8 篇面经，94 道题
-- 面试轮次：一面 · 业务面 → 二面 · 业务面 → 三面 · HR 面
-- 常考方向：求职动机、实习经历、电商业务理解、场景题、工作强度、HR 面
+- 收录：6 篇面经，73 道题
+- 面试轮次：一面 · 技术面（约 60 分钟） → 二面 · 技术面（约 45 分钟） → HR 面
+- 常考方向：手写代码、Promise、项目深挖、性能优化、AI 流式输出、响应式原理
 - 示例题：
-  - 你认为拼多多应该做闪购吗？
-  - 怎么说服当地商家入驻 Temu？
-- 完整面经：[拼多多运营管培生校招面经](https://mianjingku.com/mianjing/pinduoduo-yunying-campus)
+  - 用 Promise 实现带失败重试和超时控制的请求函数，并区分失败和超时。
+  - 写一个 React Hook useVue，让组件能像 Vue 一样响应式更新。
+- 完整面经：[拼多多前端开发校招面经](https://mianjingku.com/mianjing/pinduoduo-qianduan-campus)
+
+## 数据分析校招面经
+
+- 收录：4 篇面经，43 道题
+- 面试轮次：一面 · 业务面（SQL + 统计） → 二面 · 业务面 → 三面 · 业务 / 主管面 → HR 面
+- 常考方向：AB 实验、统计与假设检验、SQL 手写、因果推断、业务场景题、工作强度
+- 示例题：
+  - AB 实验的样本量怎么定？实验周期怎么确定？
+  - 写 SQL：按 GMV 给店铺分层，取前 10% 的店铺。
+- 完整面经：[拼多多数据分析校招面经](https://mianjingku.com/mianjing/pinduoduo-shuju-fenxi-campus)
+
+## 客户端开发实习面经
+
+- 收录：3 篇面经，33 道题
+- 面试轮次：一面 · 项目 + 手撕 → 二面 · 八股 + 手撕 → 三面 · 主管面 → HR 面
+- 常考方向：手撕算法、线程与线程池、JVM 垃圾回收、操作系统、计算机网络、项目深挖
+- 示例题：
+  - 线程池有哪些参数？为什么要设最大线程数？饱和策略有哪些？
+  - 1 亿个数里找出最大的 100 个，怎么做？
+- 完整面经：[拼多多客户端开发实习面经](https://mianjingku.com/mianjing/pinduoduo-kehuduan-intern)
+
+## 前端开发实习面经
+
+- 收录：3 篇面经，30 道题
+- 面试轮次：一面 · 技术面 → 二面 · 技术面
+- 常考方向：手写代码、构建与编译、React Hooks、性能优化、跨域
+- 示例题：
+  - 实现 myPromiseMap：输入数组、回调和最大并发数，返回结果数组。
+  - A 站向 B 站发跨域请求，CORS 的 credentials 要在哪边设置？带的是谁的 Cookie？
+- 完整面经：[拼多多前端开发实习面经](https://mianjingku.com/mianjing/pinduoduo-qianduan-intern)
+
+## 前端开发社招面经
+
+- 收录：3 篇面经，41 道题
+- 面试轮次：一面 · 技术面（八股 + 手撕） → 二面 · 项目面 → HR 面
+- 常考方向：浏览器渲染、框架原理、webpack 工程化、性能优化、手撕代码、作息与竞业
+- 示例题：
+  - 虚拟 DOM 一定能提高性能吗？为什么？
+  - webpack 打包有哪些瓶颈？怎么优化？
+- 完整面经：[拼多多前端开发社招面经](https://mianjingku.com/mianjing/pinduoduo-qianduan-social)
 
 ---
 
-[← 返回全部公司](../README.md)
+[← 返回全部公司](../README.md) · [在线求职工具箱](../tools.md) · [面经库官网](https://mianjingku.com)

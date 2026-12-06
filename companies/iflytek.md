@@ -1,6 +1,16 @@
-# 科大讯飞面经：秋招春招实习面试真题（3 个岗位）
+# 科大讯飞面经：秋招春招实习社招面试真题（5 个岗位）
 
 按岗位整理的科大讯飞近期面经：每个岗位列出面试轮次、常考方向和两道示例题。完整题目在 [面经库 · 科大讯飞](https://mianjingku.com/gongsi/iflytek)。
+
+## 后端开发（Java / Agent）校招面经
+
+- 收录：11 篇面经，150 道题
+- 面试轮次：一面 · 技术面 → 二面 · 技术面 / 项目面 → 三面 · HR 面 → 四面 · 高管面（部分岗位）
+- 常考方向：项目深挖、Agent 与 RAG、AI Coding、MySQL、Java 并发、行为面
+- 示例题：
+  - Agent 进程重启后从哪里恢复？怎么避免重复执行有副作用的工具？
+  - MySQL 什么时候会发生死锁？怎么解决？
+- 完整面经：[科大讯飞后端开发（Java / Agent）校招面经](https://mianjingku.com/mianjing/iflytek-houduan-campus)
 
 ## 产品经理校招面经
 
@@ -12,16 +22,6 @@
   - 市场调研和用户调研具体怎么做？最后得出了什么结论？
 - 完整面经：[科大讯飞产品经理校招面经](https://mianjingku.com/mianjing/iflytek-chanpin-jingli-campus)
 
-## 后端开发（Java / Agent）校招面经
-
-- 收录：8 篇面经，104 道题
-- 面试轮次：一面 · 技术面 → 二面 · 技术面 / 项目面 → 三面 · HR 面 → 四面 · 高管面（部分岗位）
-- 常考方向：项目深挖、Agent 与 RAG、AI Coding、MySQL、Java 并发、行为面
-- 示例题：
-  - Agent 进程重启后从哪里恢复？怎么避免重复执行有副作用的工具？
-  - MySQL 什么时候会发生死锁？怎么解决？
-- 完整面经：[科大讯飞后端开发（Java / Agent）校招面经](https://mianjingku.com/mianjing/iflytek-houduan-campus)
-
 ## 嵌入式软件开发校招面经
 
 - 收录：8 篇面经，75 道题
@@ -32,6 +32,26 @@
   - I2C 指定地址读的时序是怎样的？
 - 完整面经：[科大讯飞嵌入式软件开发校招面经](https://mianjingku.com/mianjing/iflytek-qianrushi-campus)
 
+## AI 研究算法工程师（校招）校招面经
+
+- 收录：6 篇面经，62 道题
+- 面试轮次：一面 · 技术面 → 二面 · 技术面 → 三面 · 主管面 → HR 面
+- 常考方向：科研项目深挖、深度学习基础、分布式训练、推理框架、星火大模型、C++ 与 Python
+- 示例题：
+  - 讲讲 ZeRO 1、2、3 的区别和各自的通信、显存开销。
+  - 你怎么看星火大模型？如果加入星火项目，你会做哪些事？
+- 完整面经：[科大讯飞AI 研究算法工程师（校招）校招面经](https://mianjingku.com/mianjing/iflytek-suanfa-campus)
+
+## 大模型 / 语音算法（实习）实习面经
+
+- 收录：2 篇面经，19 道题
+- 面试轮次：一面 · 技术面
+- 常考方向：大模型基础、Transformer、后训练与强化学习、量化与长上下文、项目深挖、数组手撕
+- 示例题：
+  - 一个 8B 的大模型做 int8 量化后，大概占多少存储？
+  - 用户投诉大模型输出质量差，你会从哪些方面改进？
+- 完整面经：[科大讯飞大模型 / 语音算法（实习）实习面经](https://mianjingku.com/mianjing/iflytek-suanfa-intern)
+
 ---
 
-[← 返回全部公司](../README.md)
+[← 返回全部公司](../README.md) · [在线求职工具箱](../tools.md) · [面经库官网](https://mianjingku.com)

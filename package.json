@@ -1,0 +1,39 @@
+{
+  "name": "mianjingku-mcp",
+  "version": "1.1.0",
+  "description": "面经库 MCP Server：检索中国互联网、银行金融、央国企、快消、四大、制造新能源等名企校招/春招/秋招/实习/社招面试真题、面试轮次与在线求职工具",
+  "type": "module",
+  "homepage": "https://mianjingku.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/likeeating/xiaozhao-mianjing.git"
+  },
+  "bugs": {
+    "url": "https://github.com/likeeating/xiaozhao-mianjing/issues"
+  },
+  "bin": {
+    "mianjingku-mcp": "./mcp/server.mjs",
+    "xiaozhao-mianjing": "./mcp/server.mjs"
+  },
+  "files": [
+    "mcp/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "interview",
+    "interview-questions",
+    "campus-recruitment",
+    "mianjing",
+    "chinese",
+    "career"
+  ],
+  "author": "面经库 (https://mianjingku.com)",
+  "license": "MIT"
+}

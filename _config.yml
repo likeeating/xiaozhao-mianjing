@@ -1,0 +1,8 @@
+title: "秋招春招实习面经汇总 · 面经库"
+description: "各公司各岗位校招、春招、秋招、实习与社招面试轮次、常考方向与真实面试题速查"
+exclude:
+  - mcp
+  - package.json
+  - smithery.yaml
+  - glama.json
+  - node_modules
